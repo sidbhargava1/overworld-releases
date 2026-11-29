@@ -1,0 +1,14 @@
+    <item>
+      <title>Overworld 0.6.3</title>
+      <pubDate>Sun, 29 Nov 2026 16:31:55 +0000</pubDate>
+      <sparkle:version>0.6.3</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Picking a time of day in the corner now keeps the smoother water, boats and trees going for 20 seconds, so you see the new light move.</li>
+</ul>
+<p>sha256 4a17b5918f74c83b1573138d05fa0668db7eb0baabd0016abfa736eddc33979a</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.3/Overworld-0.6.3.dmg" length="4847203" type="application/octet-stream" sparkle:edSignature="LllePwgpVJTPwjIQnyNBhm3Hez7gsEm3H073kM8+qg/6FqdrxMiJEknZkUxm/6fN2QaTf8F0ZJSOgjwkzDLZCg=="/>
+    </item>
