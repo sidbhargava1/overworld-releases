@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.5.2</title>
+      <pubDate>Sun, 29 Nov 2026 03:07:24 +0000</pubDate>
+      <sparkle:version>0.5.2</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The house toolbar's icons are now all the same size, so the row reads evenly.</li>
+<li>The notice board stands clear of the café flowers and reads from the town view: the bougainvillea no longer hides its face.</li>
+</ul>
+<p>sha256 ff78a84dd03bd23142c9ecd2c4f8b4104056baf84fd483e384455ed6272f3b12</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.5.2/Overworld-0.5.2.dmg" length="4510139" type="application/octet-stream" sparkle:edSignature="nX49AowukkhWA9sygR1iJZq2K6lF/KZep7RFU+jfwa2JBjXewi/Rv5TnBQ0ZpmDT5lolT+lqlCSRUeG6V565Cw=="/>
+    </item>
