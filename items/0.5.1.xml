@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.5.1</title>
+      <pubDate>Sun, 29 Nov 2026 03:05:41 +0000</pubDate>
+      <sparkle:version>0.5.1</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Names of repos you are no longer working in now leave the notice board. Before, a repo that had no house could stay on the board's plate long after its last session ended; now it goes once nothing there is live, and returns if you work in it again.</li>
+<li>A helper that was resumed and then died without a clean hand-back now finishes properly instead of lingering as if it were still working.</li>
+</ul>
+<p>sha256 1f531886eac2f800936d08b7f2dde01a6a39e243443b01ee1d98bca4840efaef</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.5.1/Overworld-0.5.1.dmg" length="4509607" type="application/octet-stream" sparkle:edSignature="Hy/wTvzNuphtmdyzBI2NlKbeWIF7DB8ONJYsFwO8SeBC++RFDCdpwmytJcl9JGJvvjyif9/DAxTzvD9x4mJUBA=="/>
+    </item>
