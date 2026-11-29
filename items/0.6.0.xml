@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.6.0</title>
+      <pubDate>Sun, 29 Nov 2026 14:08:16 +0000</pubDate>
+      <sparkle:version>0.6.0</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>New look: Overworld's mark is now the quay, a gabled house, its annex and the campanile, in the menu bar, the Dock icon, the first-run screen and the website. When the opening film shows the title, smoke rises from the chimney and the window lamp comes on.</li>
+<li>A small button in the bottom-left corner of the town sets the time of day. Leave it on Follow the clock, or pin Dawn, Day, Dusk or Night: the sun sweeps across the sky to the new hour and the shadows move with it. Only the light changes; everyone's real times stay real. The opening title also reads better at dawn.</li>
+</ul>
+<p>sha256 a47717348c9e06e30f5758b2a1fd5ebbd57744c352f94f1dbddb1330bb6e7d90</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.0/Overworld-0.6.0.dmg" length="4824550" type="application/octet-stream" sparkle:edSignature="CdSai/obGITqc06MFZp3O/QMePAGZxDMmHGbw9nq2C0ETCwm5zyb1874VcIk6kb3/olw6Ed0AqXFTkVa1baUDA=="/>
+    </item>
