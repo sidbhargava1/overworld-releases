@@ -1,0 +1,14 @@
+    <item>
+      <title>Overworld 0.6.2</title>
+      <pubDate>Sun, 29 Nov 2026 16:12:44 +0000</pubDate>
+      <sparkle:version>0.6.2</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Smoother water, boats and trees. While you are using the town, and your Mac is on power and cool, the sea, the moored boats and the trees move in finer steps; left alone, the town goes back to its gentle stepped motion and costs what it did. Each tree now sways on its own rhythm, with gusts that cross the town, and the boats bob on the harbour swell. The sea also keeps its detail after the app has been open for days.</li>
+</ul>
+<p>sha256 72d2b6f10ef4f14ab195b9dc57babd49de8dd229d1ca313c045363aa74bff4ce</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.2/Overworld-0.6.2.dmg" length="4847137" type="application/octet-stream" sparkle:edSignature="Ya7kYdkasCEWEEUbjCm0QbpYj8ZS7duI4n2lG91jWDH31T+Afu5y1EJgWPiN5osKr6tdmO+X7ubHk42mwbDSAA=="/>
+    </item>
