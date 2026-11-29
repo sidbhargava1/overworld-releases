@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.5.3</title>
+      <pubDate>Sun, 29 Nov 2026 06:24:19 +0000</pubDate>
+      <sparkle:version>0.5.3</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The notch now shows what is coming next. Open it and each row says what an agent or workstream is doing and when it is due, as a clock time ("01:30", "Tomorrow 09:00", "12 min late"), sorted by what lands next. Agents waiting for you stay at the top.</li>
+<li>Managers can publish their plan to the notch: a small script turns a list of workstreams, due times and notes into the file Overworld reads. Nothing in it is saved anywhere else.</li>
+</ul>
+<p>sha256 144744c05e70c9c1d31df76771f197c4a646a0538ee19c9385f942a98695437b</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.5.3/Overworld-0.5.3.dmg" length="4605929" type="application/octet-stream" sparkle:edSignature="lSSV6o0SPJgxGdtmo/sM5cvA82kWA/NP2spL+Gx3PwUoo1CwnmbC2fU+gBsDkdOgs+HPcJ9aGrUU8YWtPm0gDQ=="/>
+    </item>
