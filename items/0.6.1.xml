@@ -1,0 +1,14 @@
+    <item>
+      <title>Overworld 0.6.1</title>
+      <pubDate>Sun, 29 Nov 2026 14:48:10 +0000</pubDate>
+      <sparkle:version>0.6.1</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The notch drop-down has more room: text sits further in from the edges, the header is larger, the bottom corners are softer, and a selected row floats inside the panel. Bell rows show just how long they have waited, and asleep runs show a moon.</li>
+</ul>
+<p>sha256 cb4304d483f6be7ed5a19d28031366ab6b000f2cd5395e1f603413da5a196ba4</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.1/Overworld-0.6.1.dmg" length="5872815" type="application/octet-stream" sparkle:edSignature="su0OcI4uPHK2lQsGLavJBSsnvwFh/oJLqMplnnAcN7BTp/4RJgTziNcGz0YCPDmkrFX56HcxxLeGc3JYzAfpAQ=="/>
+    </item>
