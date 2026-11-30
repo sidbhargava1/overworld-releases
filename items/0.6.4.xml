@@ -1,0 +1,16 @@
+    <item>
+      <title>Overworld 0.6.4</title>
+      <pubDate>Mon, 30 Nov 2026 06:50:24 +0000</pubDate>
+      <sparkle:version>0.6.4</sparkle:version>
+      <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Today, in the notch. Click the top of the notch drop-down to open today's dashboard: how many runs finished, the longest a bell waited, your Claude tokens in the last five hours, the to-do list, and an hourly chart for each house. Esc steps back. While you're paused by a usage limit, the drop-down says until when.</li>
+<li>Overworld can now count the tokens your Claude Code sessions use, from the transcripts on your Mac. It keeps only the numbers, in memory, and sends nothing. Turn it off in Settings, Usage.</li>
+<li>A task row is named by its stream in both the drop-down and the dashboard.</li>
+</ul>
+<p>sha256 97c59a29abfb76bccfc681ac57635239bf7cfb0c28276041f3c5d8ef5f5f5992</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.4/Overworld-0.6.4.dmg" length="6268380" type="application/octet-stream" sparkle:edSignature="WftzoswiRWrv2MaBzzWVWY0cZmBbTqMKsB8jBi8dkx3RRw6OWyr+Hx1bukK8h2VgWz+fvVlFQNmP97wEeCPGDA=="/>
+    </item>
