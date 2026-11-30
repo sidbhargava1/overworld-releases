@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.7</title>
+      <pubDate>Mon, 30 Nov 2026 17:06:53 +0000</pubDate>
+      <sparkle:version>0.6.7</sparkle:version>
+      <sparkle:shortVersionString>0.6.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The house mic can now deliver your line straight into the manager's session, when that is safe: the session is idle or between tool calls, in default or accept-edits mode. Otherwise Overworld copies the line and brings the terminal forward, as before. Nothing is ever typed for you, and the mic is still off until you turn it on in Settings, Voice.</li>
+<li>After you press Send, the line under the toolbar says how it went: Handed over, Waiting for your OK in the terminal, Delivered, Answered (the reply is on the manager card), No sign it arrived, or Not sent, with Try again or Hand off.</li>
+</ul>
+<p>sha256 9cd51e389b5616add53a3b3932787958a98141498531fac8702fc800488a0692</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.7/Overworld-0.6.7.dmg" length="34759735" type="application/octet-stream" sparkle:edSignature="POUKLXFpLUctGPhk9fwW+BvBH6tTnrFwTjE5wPvFoyr8dav/Dc+DRgcJkbZYs4U/zXzDIjXKveuVwqrhHyLECA=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.6</title>
       <pubDate>Mon, 30 Nov 2026 16:05:19 +0000</pubDate>
       <sparkle:version>0.6.6</sparkle:version>
