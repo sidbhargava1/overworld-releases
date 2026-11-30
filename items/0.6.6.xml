@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.6.6</title>
+      <pubDate>Mon, 30 Nov 2026 16:05:19 +0000</pubDate>
+      <sparkle:version>0.6.6</sparkle:version>
+      <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The residents on the terraces are easier to see. The stairs between the terraces now run against the walls, so people climbing and resting there are no longer hidden behind trees and rooftops.</li>
+<li>The outline that appears when you point at or select a house, a resident or the Hall now has a thin edge in the opposite tone, so it stands out over any background at every time of day.</li>
+</ul>
+<p>sha256 189d91d53d6ab386f3e2a6c4a2117b5eddc6173defa24bd1659beacc585e3411</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.6/Overworld-0.6.6.dmg" length="34675267" type="application/octet-stream" sparkle:edSignature="hh0O/UEVWwz37rAUAS1W3R7nSAfkXEaBqPO5QDQ+bFXId66h9WVK96OKDO6fLePXd2JNZmlyblIndH7ZZ2/WAg=="/>
+    </item>
