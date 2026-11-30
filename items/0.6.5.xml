@@ -1,0 +1,17 @@
+    <item>
+      <title>Overworld 0.6.5</title>
+      <pubDate>Mon, 30 Nov 2026 12:02:56 +0000</pubDate>
+      <sparkle:version>0.6.5</sparkle:version>
+      <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>A mic on each house. Turn it on in Settings, Voice (it starts off). Then the toolbar over a house has a mic: press it and say a short line for that house's manager. When the manager is standing at its door, a "!" stands over it while Overworld listens. You read back what it heard and press Send, and Overworld copies the line and brings that session's terminal forward for you to paste. Overworld never types anything for you.</li>
+<li>Speech is recognised on this Mac with the speech model Sotto already downloaded; Overworld downloads nothing. If the model isn't there, the mic says so.</li>
+<li>macOS asks for the microphone the first time you press the mic, never at launch. No audio and no text is kept.</li>
+<li>The keyboard focus ring on the house toolbar is now easy to see.</li>
+</ul>
+<p>sha256 482c5fb3550b98cea0f2c178ad202e1c481e92d0a418234e01a50329a80356ee</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.5/Overworld-0.6.5.dmg" length="34641420" type="application/octet-stream" sparkle:edSignature="PLfwzNu10Uojw/Q3f/bSQs0yei/v4Z0bwwmUbW3FQbIL/9TbS6vmj0JkN9ZBZfX+cq1WXIljWcN+DC6E81n+DQ=="/>
+    </item>
