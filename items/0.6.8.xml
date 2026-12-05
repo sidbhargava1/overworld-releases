@@ -1,0 +1,16 @@
+    <item>
+      <title>Overworld 0.6.8</title>
+      <pubDate>Sat, 05 Dec 2026 22:54:22 +0000</pubDate>
+      <sparkle:version>0.6.8</sparkle:version>
+      <sparkle:shortVersionString>0.6.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>A second look for the town. Open the settings corner and choose Look: Pixel or Smooth. Pixel is the crisp pixel-art town you know. Smooth draws the same town at your screen's full resolution, with soft edges and a gentler light. Your choice is kept between launches.</li>
+<li>New installs start on Pixel.</li>
+<li>Depth blur only applies to Pixel. Under Smooth it is greyed out in Settings and keeps your choice for when you switch back.</li>
+</ul>
+<p>sha256 ad6dc5c596c12bb94f510cb0f6eaf65b9db24f644108847ab7d13268a396267c</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.8/Overworld-0.6.8.dmg" length="34801020" type="application/octet-stream" sparkle:edSignature="rZj7cNuWWvDY0Q7n+SHJc5RHP93U+BxobusFM1QGKlcCyY6SKdOHWkQMqU6Tmmxvdx+vZB/+ouHrAaYY4OX+BQ=="/>
+    </item>
