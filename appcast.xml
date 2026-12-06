@@ -5,6 +5,24 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.11</title>
+      <pubDate>Sun, 06 Dec 2026 18:51:50 +0000</pubDate>
+      <sparkle:version>0.6.11</sparkle:version>
+      <sparkle:shortVersionString>0.6.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>La Piazzetta: the town has a square. Choose Piazza in the View menu (Command-3) or from the menu bar icon, and the camera swings round the campanile to look inland over a paved square with a loggia, two painted palazzi and a fountain. Esc, the Town chevron or Command-1 takes you back.</li>
+<li>Two stone benches stand beside the fountain, and four spots round its rim. Idle residents sit and stand there when the terraces are full.</li>
+<li>The bank sits in the loggia. Its plaque shows how much of your token allowance you have used, and its shutters close while Claude Code is paused. Click it, or use the bank row on the Hall card, to open the bank's card.</li>
+<li>Residents walk down to the square from the houses.</li>
+<li>Entering a house from the Piazza goes back to Town first, then into the house.</li>
+</ul>
+<p>sha256 ff569511cba88c3061ce3faf3889a139553cb1c2c741e0226348a1b1fea5badf</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.11/Overworld-0.6.11.dmg" length="35048641" type="application/octet-stream" sparkle:edSignature="cLLUmlavulrzYamTP2hPYVaNbCZSOmPL/x0oA3r8YFCoRCbsIXVIcU26KqgncV0ofddJXk0/Qs0KxlhB4aMLCg=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.10</title>
       <pubDate>Sun, 06 Dec 2026 07:30:36 +0000</pubDate>
       <sparkle:version>0.6.10</sparkle:version>
