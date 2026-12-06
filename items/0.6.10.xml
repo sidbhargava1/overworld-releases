@@ -1,0 +1,18 @@
+    <item>
+      <title>Overworld 0.6.10</title>
+      <pubDate>Sun, 06 Dec 2026 07:30:36 +0000</pubDate>
+      <sparkle:version>0.6.10</sparkle:version>
+      <sparkle:shortVersionString>0.6.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The notch header can now show how much of your Claude allowance you have used, for example "62% used". It uses the percent Claude Code reports, or the five-hour budget you set in Settings, or your token count when neither is available.</li>
+<li>The dashboard's second figure shows the same, with when it resets.</li>
+<li>In Settings, under Usage, you can type a five-hour budget such as 9M. Settings also notes how many tokens this Mac had counted the last times Claude Code paused you.</li>
+<li>To read the percent, Overworld adds a small status line to Claude Code's settings while "Count token usage" is on. It is not added if you already have your own status line. Claude Code's "? for shortcuts" hint is not shown while it is installed.</li>
+<li>If you already had the hook installed, Settings has a "Show percent used" button that adds it.</li>
+</ul>
+<p>sha256 f50033bcd96b19ef3e4dce8d5fd564ad483bd5f442299c1f6e9137a716e11187</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.10/Overworld-0.6.10.dmg" length="34971025" type="application/octet-stream" sparkle:edSignature="IWnxWLPbF5KdUNNkfNwv4VWNO8Ity/P1YqMmT5U/SFAF87wZ9rAaOvcWddaELwa4yxo82u+XeE4ZZ3XjxMzGAg=="/>
+    </item>
