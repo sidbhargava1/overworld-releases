@@ -5,6 +5,22 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.12</title>
+      <pubDate>Sun, 06 Dec 2026 20:59:20 +0000</pubDate>
+      <sparkle:version>0.6.12</sparkle:version>
+      <sparkle:shortVersionString>0.6.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>New: Pause all. In Settings, turn on Pause, which adds a small hook to Claude Code's settings. The notch's Streams and To do lines then show "Pause all". Each session stops at its next tool call and waits; the notch counts them ("Pausing · 3 of 9", then "Paused by you"). "Resume all" lets them continue. Nothing is stopped or refused, and a hold ends by itself after 5 hours.</li>
+<li>A session Overworld could not hold is marked "not paused" so you can see it.</li>
+<li>Pause is off until you turn it on. Turning it off, or quitting Overworld, releases every hold.</li>
+</ul>
+<p>sha256 731e993e034d9d87ce2ff8c311d9c0baf4522e721655508b90cd4b5d8af550ca</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.12/Overworld-0.6.12.dmg" length="35241058" type="application/octet-stream" sparkle:edSignature="m9GB05L752+vQ9CPXu3IOpI9LG4LS1kTKVInjUtL/r13tmZxypplXPfvegsVmm/1G1m2h/eG9cbh38tLlY6wDA=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.11</title>
       <pubDate>Sun, 06 Dec 2026 18:51:50 +0000</pubDate>
       <sparkle:version>0.6.11</sparkle:version>
