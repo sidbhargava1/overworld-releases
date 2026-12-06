@@ -5,6 +5,24 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.9</title>
+      <pubDate>Sun, 06 Dec 2026 05:16:36 +0000</pubDate>
+      <sparkle:version>0.6.9</sparkle:version>
+      <sparkle:shortVersionString>0.6.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The notch dashboard is easier to read. To-do rows now show the full title, with a second line for the stream and note, so you can tell what is being worked on.</li>
+<li>"Finished by house" counts how many runs each house finished today, in place of the hourly chart.</li>
+<li>The figures under the header have plainer captions: finished, tokens for the last 5 hours, and typical bell wait.</li>
+<li>Wherever Overworld says a run is done, it now says "finished".</li>
+<li>The notch header shows your token count for the last 5 hours, before the small chart.</li>
+</ul>
+<p>sha256 e6a60e8e954726591e8d68ea02877113fc8ebf0a831b1c0c27cdfab9e05c58a9</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.9/Overworld-0.6.9.dmg" length="34840196" type="application/octet-stream" sparkle:edSignature="yvfJyfeRRTVFWUR/QhKEeDf12PH6e+BZ+u64SCAtfci3D1h4k974WhBB5R0wKI19/iEQD0EVlk3CIVAdx123CA=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.8</title>
       <pubDate>Sat, 05 Dec 2026 22:54:22 +0000</pubDate>
       <sparkle:version>0.6.8</sparkle:version>
