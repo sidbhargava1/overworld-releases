@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.6.16</title>
+      <pubDate>Mon, 07 Dec 2026 03:47:24 +0000</pubDate>
+      <sparkle:version>0.6.16</sparkle:version>
+      <sparkle:shortVersionString>0.6.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Twist two fingers on the trackpad to turn the camera between the town and the piazza: clockwise to the piazza, counterclockwise back.</li>
+<li>Dragging with the mouse past the bottom of the town, or the piazza's back edge, now turns the camera too.</li>
+</ul>
+<p>sha256 0de881b4cdd269e17f2770b80a6728cd3f42ea1cccd149e8e92085d45f4ca90c</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.16/Overworld-0.6.16.dmg" length="35248350" type="application/octet-stream" sparkle:edSignature="bSs3Hdsee38LBAWQaBnZ/4w8b/TaqRr81quLvhdyCUnZxqQHrCOkl3/3aZwT7F9rBOzr7JmQJg/I3G4fPv2aAQ=="/>
+    </item>
