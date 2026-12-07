@@ -1,0 +1,27 @@
+    <item>
+      <title>Overworld 0.6.19</title>
+      <pubDate>Mon, 07 Dec 2026 14:10:07 +0000</pubDate>
+      <sparkle:version>0.6.19</sparkle:version>
+      <sparkle:shortVersionString>0.6.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Residents now turn in eighths. As you turn the town, each person shows the in-between views too (three-quarters to you, three-quarters away), so a turn no longer jumps a whole quarter at a time. Walkers pick the view for the way they are heading; people standing still change view a little after you pass the half-way angle, so a shaking camera does not make them flicker.</li>
+<li>A tilt. Press Option with the up and down arrows to look down on the town from higher (up) or come back toward the horizon (down); hold Shift for bigger steps. Holding Option and dragging up or down tilts too: drag down to see more from above. The tilt goes up to 60 degrees, stays through moving, turning and zooming, and every way back to a view (Town button, Command-1, 0, Esc, Command-3) puts it back. Town at its usual angle looks exactly as before.</li>
+</ul>
+<p>Still true of the free camera:</p>
+<ul>
+<li>Anyone sitting, leaning on a wall, or the smith at work still turns in quarter steps.</li>
+<li>The house names show only at the town's usual angle and tilt; the house toolbar shows at the usual angle at any tilt, and the bank's plaque only at the piazza's.</li>
+<li>Above about 50 degrees of tilt the roofs read as flat slabs.</li>
+<li>Where the hill is too close for the camera to clear, a turn, a move or a tilt downward simply stops, with no message.</li>
+<li>Beyond the last up-coast terraces the hillside is bare again.</li>
+<li>At the smallest window sizes, a view near the inland edge of the town can fill part of the frame with bare hillside, and a few views toward the far hillside show its farthest corner without tree shadows.</li>
+<li>Seen from high up, distant ground and sea look hazy, the same haze as the town's.</li>
+<li>The pixel look may crawl a little while you turn; this is not measured yet.</li>
+<li>The headland's houses face away from the town, so they read only from the piazza side.</li>
+</ul>
+<p>sha256 d89ee61b95e2fa89803001d87ce3b0cc750d62dc4f379b55800ca48cefcff9da</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.19/Overworld-0.6.19.dmg" length="35244802" type="application/octet-stream" sparkle:edSignature="n1ClXElNCqTF4dyCaG52IHrprbadnuQY5Y8kxiWCdZig7PCh1QflPxk0Ypyf3MdyGfEwcSNjAKYHuA2OrGmwBQ=="/>
+    </item>
