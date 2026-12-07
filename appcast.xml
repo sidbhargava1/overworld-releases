@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.14</title>
+      <pubDate>Mon, 07 Dec 2026 02:40:33 +0000</pubDate>
+      <sparkle:version>0.6.14</sparkle:version>
+      <sparkle:shortVersionString>0.6.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>While you pause your sessions, their houses go quiet: no chimney smoke, no chatter and no "..." marks, and the workers inside stand at their stations with their tools down. Everything starts again when you resume.</li>
+</ul>
+<p>sha256 c8aaff16b96f51f7b7dafae645e4a8432041fac529eee13349957176e4ae6be7</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.14/Overworld-0.6.14.dmg" length="35193887" type="application/octet-stream" sparkle:edSignature="EfWAof2xPgTa7a22EgHc0UCJA/kBFOHtoiG3KtvwIe1Cgb1F66DeTD7Z7Vrl0OaswXBbkAgqnn+/87IjX/GzAw=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.13</title>
       <pubDate>Mon, 07 Dec 2026 00:11:34 +0000</pubDate>
       <sparkle:version>0.6.13</sparkle:version>
