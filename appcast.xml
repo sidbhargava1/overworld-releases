@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.13</title>
+      <pubDate>Mon, 07 Dec 2026 00:11:34 +0000</pubDate>
+      <sparkle:version>0.6.13</sparkle:version>
+      <sparkle:shortVersionString>0.6.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The selected house, resident or bank now has a bolder ring, so it stands apart from the one you hover.</li>
+</ul>
+<p>sha256 233a7db50c0298dd153255b3f3bcf65eaf0fb9948df24cd3257127e642bbd1fc</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.13/Overworld-0.6.13.dmg" length="35194790" type="application/octet-stream" sparkle:edSignature="738VwKrK5MsLnU/f2361Hd2B7pzQr1QmnyiS47YVL0J5RUbbSfm5g4EnlHdWPPVRl0kkuCnHD+S2rZQfz5LXBQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.12</title>
       <pubDate>Sun, 06 Dec 2026 20:59:20 +0000</pubDate>
       <sparkle:version>0.6.12</sparkle:version>
