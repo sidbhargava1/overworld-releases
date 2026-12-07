@@ -1,0 +1,27 @@
+    <item>
+      <title>Overworld 0.6.18</title>
+      <pubDate>Mon, 07 Dec 2026 11:32:20 +0000</pubDate>
+      <sparkle:version>0.6.18</sparkle:version>
+      <sparkle:shortVersionString>0.6.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The backs of the houses are no longer blank. Turn the camera round and every project house has a row of windows at the back that line up with the front, lit at night exactly when the front windows are, a drainpipe at one corner, and on about one house in three a line of washing. The small homes have a window at the back too.</li>
+<li>The terraces carry on up the coast: walls, steps, olive and lemon groves and a few cypresses continue past the last plot, fading into the hillside, so a turned view from the town no longer ends in bare ground.</li>
+<li>The town itself looks exactly as before.</li>
+</ul>
+<p>Still true of the free camera:</p>
+<ul>
+<li>Beyond the last up-coast terraces the hillside is bare again.</li>
+<li>The house names and the house toolbar show only when the camera is at the town's usual angle, and the bank's plaque only at the piazza's.</li>
+<li>Residents turn in quarter steps, so a walker's picture jumps at four angles.</li>
+<li>At the smallest window sizes, a view near the inland edge of the town can fill part of the frame with bare hillside, and a few views toward the far hillside show its farthest corner without tree shadows.</li>
+<li>Seen from high up, distant ground and sea look hazy, the same haze as the town's.</li>
+<li>The pixel look may crawl a little while you turn; this is not measured yet.</li>
+<li>Where the hill is too close for the camera to clear, a turn or a move simply stops, with no message.</li>
+<li>The headland's houses face away from the town, so they read only from the piazza side.</li>
+</ul>
+<p>sha256 fdbc1770e4a4d3149ec04c274301ccf0eef0939380f6b7743fa1986b1bced8af</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.18/Overworld-0.6.18.dmg" length="35256235" type="application/octet-stream" sparkle:edSignature="EJEgEbj0J7qx4Vcyimw9oqhYiIlE12+iV5dkWkzYNCvxXPUpeW8q3RrtTzxZdSf9q27Et1395aAplwtH5G9fDw=="/>
+    </item>
