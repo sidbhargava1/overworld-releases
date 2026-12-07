@@ -5,6 +5,35 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.17</title>
+      <pubDate>Mon, 07 Dec 2026 09:23:56 +0000</pubDate>
+      <sparkle:version>0.6.17</sparkle:version>
+      <sparkle:shortVersionString>0.6.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>A free camera. Twist two fingers on the trackpad to turn the town to any angle and leave it there; hold Option and drag, or press Option with the left and right arrows, to turn with the mouse or keyboard. The turn is about the middle of the view, and it settles onto the town's usual angle and the piazza's when you let go within a few degrees of them. Scroll or drag to move the view anywhere across the town, the quay, the pier and the square.</li>
+<li>Town stays home: the Town button, Command-1, 0 and Esc bring the camera back to the usual view, turning the short way round. Command-3 still goes to the piazza.</li>
+<li>Clicking a house from a turned view first turns to the front, then goes inside; Esc brings your angle back.</li>
+<li>The old scroll-past-the-edge and one-step twist are gone; turning and moving replace them.</li>
+</ul>
+<p>Known limits in this first free camera:</p>
+<ul>
+<li>The backs of the houses are plain walls: gables, roofs and chimneys, with no windows or doors.</li>
+<li>The house names and the house toolbar show only when the camera is at the town's usual angle, and the bank's plaque only at the piazza's. Turn a degree off and they are gone.</li>
+<li>Residents turn in quarter steps, so a walker's picture jumps at four angles.</li>
+<li>The hillside up the coast beyond the row of plots is bare ground.</li>
+<li>At the smallest window sizes, a view near the inland edge of the town can fill part of the frame with bare hillside.</li>
+<li>At the two smallest window sizes, a few free-camera views toward the far hillside show its farthest corner without tree shadows.</li>
+<li>The pixel look may crawl a little while you turn; this is not measured yet.</li>
+<li>Where the hill is too close for the camera to clear, a turn or a move simply stops, with no message.</li>
+<li>The headland's houses face away from the town, so they read only from the piazza side.</li>
+</ul>
+<p>sha256 fc032f9a35b15c26a7f3db65125688913e9afd35e44996531ad0d1ae741fd4a6</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.17/Overworld-0.6.17.dmg" length="35255411" type="application/octet-stream" sparkle:edSignature="g16XFt/EqNknm9WFStWC8CMz9yEJ4eq/9r+asAbr06sLE31byTxAU7yKjbgBNg1bNsURv0N/jxfsn+p1Bac0Cw=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.16</title>
       <pubDate>Mon, 07 Dec 2026 03:47:24 +0000</pubDate>
       <sparkle:version>0.6.16</sparkle:version>
