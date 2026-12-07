@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.15</title>
+      <pubDate>Mon, 07 Dec 2026 02:51:39 +0000</pubDate>
+      <sparkle:version>0.6.15</sparkle:version>
+      <sparkle:shortVersionString>0.6.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Scroll down past the bottom of the town and the camera turns into the piazza; scroll up at the piazza's back edge to turn back.</li>
+<li>Choosing the piazza again (⌘3) while you are looking around inside it brings the view back to the centre, and opening a card for someone sitting in the piazza keeps you there.</li>
+</ul>
+<p>sha256 fd84643471c5eb9458e37b9ced46cff150305d9999c2adf746506541541cf7ae</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.15/Overworld-0.6.15.dmg" length="35242021" type="application/octet-stream" sparkle:edSignature="2trGVd1/mYouOTk0yJSiUovIeKJUWL1VuQtJthN1qxJ170dRKopW2oaDYwvR2p6L6Cwo40niacssC7J+un+xBQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.14</title>
       <pubDate>Mon, 07 Dec 2026 02:40:33 +0000</pubDate>
       <sparkle:version>0.6.14</sparkle:version>
