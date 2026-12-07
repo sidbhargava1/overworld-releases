@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.20</title>
+      <pubDate>Mon, 07 Dec 2026 19:54:47 +0000</pubDate>
+      <sparkle:version>0.6.20</sparkle:version>
+      <sparkle:shortVersionString>0.6.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The town always uses the Smooth look. The Pixel/Smooth choice in the time-of-day panel is gone, and so is the Depth blur setting in Settings (it never did anything under Smooth). If you had picked Pixel before, you now get Smooth.</li>
+</ul>
+<p>sha256 71c0e96f4dbd8b6d8da89d34121a865ffdfa459c42c1717e7bd014818fea8974</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.20/Overworld-0.6.20.dmg" length="35217946" type="application/octet-stream" sparkle:edSignature="rQzMuYIDTPWRlt2QOUEUKH5qNNSciBDIsQTgKbpJQP29HDdIWsG4pF8BGl4PUPzpKDAvTiQG95ROlS1qHBjCCQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.19</title>
       <pubDate>Mon, 07 Dec 2026 14:10:07 +0000</pubDate>
       <sparkle:version>0.6.19</sparkle:version>
