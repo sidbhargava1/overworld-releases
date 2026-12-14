@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.23</title>
+      <pubDate>Mon, 14 Dec 2026 23:06:18 +0000</pubDate>
+      <sparkle:version>0.6.23</sparkle:version>
+      <sparkle:shortVersionString>0.6.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>When a chimney goes out, the town now stops redrawing its smoke as soon as the last wisp has faded, instead of about 13 seconds later, which saves a little battery.</li>
+</ul>
+<p>sha256 d4d0d10eb3017dee073660afbc138e4bbbfbfa5265a8cd2dff5d0c3561c3ecf1</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.23/Overworld-0.6.23.dmg" length="35719580" type="application/octet-stream" sparkle:edSignature="cEeQZMk5KIJVsm0lA/fUoM96LkNbnNmMSbpAreh8LQWrwfSWSp1773gSWbBeMvr76ZmuG5ELhoh5OPMqbuE5AQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.22</title>
       <pubDate>Mon, 14 Dec 2026 21:50:22 +0000</pubDate>
       <sparkle:version>0.6.22</sparkle:version>
