@@ -5,6 +5,25 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.21</title>
+      <pubDate>Mon, 14 Dec 2026 20:23:34 +0000</pubDate>
+      <sparkle:version>0.6.21</sparkle:version>
+      <sparkle:shortVersionString>0.6.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The title at the start is redrawn. The little town now stands on a thin line, with OVERWORLD under it, and it arrives in one move: the line draws out from the middle, the houses rise out of it, and the name falls into place beneath. The window of the quay house lights afterwards, and two puffs of smoke rise from its chimney. With Reduce Motion on, the title simply fades in.</li>
+<li>The same lockup (the town over a line over the name) is now on the first-run window and the website's header, so the name no longer reads as "LOVERWORLD".</li>
+</ul>
+<p>Still true of the title:</p>
+<ul>
+<li>In a small window on a high-resolution display (about 1280 by 800 on a 2x screen) the lockup is drawn about two thirds of its usual size, so it stays clear of the bell tower.</li>
+</ul>
+<p>sha256 fd498e5d58fc20a967a9eb923728a6494a1ef094adeac842cfc464f283465fe7</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.21/Overworld-0.6.21.dmg" length="35212245" type="application/octet-stream" sparkle:edSignature="TDsK7CD9vSQoX21RUqqfq4DCSDiROC7QTcRyaeSweUTRYUWP3ACSsTqNlbXG43H2yyBg7vOu9ZdSrEzNonKEAQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.20</title>
       <pubDate>Mon, 07 Dec 2026 19:54:47 +0000</pubDate>
       <sparkle:version>0.6.20</sparkle:version>
