@@ -1,0 +1,21 @@
+    <item>
+      <title>Overworld 0.6.22</title>
+      <pubDate>Mon, 14 Dec 2026 21:50:22 +0000</pubDate>
+      <sparkle:version>0.6.22</sparkle:version>
+      <sparkle:shortVersionString>0.6.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Livia now has her own drawn figure in the town, in place of the generic resident. She walks (with a visible stride), stands, sits, sleeps, works at the desk, waits at the bell, arrives and leaves, and in every one of the eight turning views she keeps her own coat, her cape and her face. When she stands still, now and then she blinks, and sometimes she looks away with her arms crossed. Only residents whose agent file names a figure get one; everyone else is drawn exactly as before.</li>
+<li>With Reduce Motion on she does not blink and does not look away, and at work she holds one pose.</li>
+</ul>
+<p>Still true of figures:</p>
+<ul>
+<li>Only Livia has a figure so far.</li>
+<li>If her picture cannot be loaded, she is drawn as the generic resident, with no message.</li>
+<li>She is drawn from eight views, so turning the town changes her view in steps, not smoothly.</li>
+</ul>
+<p>sha256 f70f5b541832402a6f3b39ca0950d79ad3ca21bc0e975591e70a9aef90374a2e</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.22/Overworld-0.6.22.dmg" length="35719418" type="application/octet-stream" sparkle:edSignature="ynt1XkdYm4trCEn1RiEsZp0tav9uO5847iAJCkaf4DDeCUtUYXaZqA82QUoKzo5fWCcKEVCbPwbYiP9ffwGSAA=="/>
+    </item>
