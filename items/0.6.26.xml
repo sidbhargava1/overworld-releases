@@ -1,0 +1,14 @@
+    <item>
+      <title>Overworld 0.6.26</title>
+      <pubDate>Tue, 15 Dec 2026 15:52:55 +0000</pubDate>
+      <sparkle:version>0.6.26</sparkle:version>
+      <sparkle:shortVersionString>0.6.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Livia now walks straight along the lanes and turns cleanly at corners and doors, instead of drifting diagonally and sidling toward a door.</li>
+</ul>
+<p>sha256 a9725dcdcee249b8c82f6fcb1c4bda3e9ac40aeba3c71a688b07b55917889095</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.26/Overworld-0.6.26.dmg" length="35834802" type="application/octet-stream" sparkle:edSignature="MQIF4DVR7zR1eRpCsD+I4H3dFWE5hkWdFMjspn1dqiH0DPt8i5sl9QNxY7CtkpGpkiCJY8BqzLIxx2yW2o9jCA=="/>
+    </item>
