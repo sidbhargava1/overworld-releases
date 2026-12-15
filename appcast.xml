@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.24</title>
+      <pubDate>Tue, 15 Dec 2026 07:07:14 +0000</pubDate>
+      <sparkle:version>0.6.24</sparkle:version>
+      <sparkle:shortVersionString>0.6.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Livia no longer walks backwards when she heads left or right: she now faces the way she is going, in every view of the town.</li>
+</ul>
+<p>sha256 257c37a830b60bf66092d33a663dfbf4f45c31e5988356b286d248f9885176b5</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.24/Overworld-0.6.24.dmg" length="35682800" type="application/octet-stream" sparkle:edSignature="gA5WIx40nP0MvXHcnUPPNFpHUtEHn35XMklMWsXbIEq9o/rFr74/x/8/xCYAGDvRxQzKHIHo1jFZ9wpo/JzRBQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.23</title>
       <pubDate>Mon, 14 Dec 2026 23:06:18 +0000</pubDate>
       <sparkle:version>0.6.23</sparkle:version>
