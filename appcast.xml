@@ -5,6 +5,23 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.6.25</title>
+      <pubDate>Tue, 15 Dec 2026 13:14:27 +0000</pubDate>
+      <sparkle:version>0.6.25</sparkle:version>
+      <sparkle:shortVersionString>0.6.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The evening light in the town is warmer: late in the afternoon the sun now rakes across the houses in gold, and the sea carries a glittering path toward it.</li>
+<li>The scenery houses look lived in. Their shutters stand at different angles (folded back, open, ajar or closed), windows light up at night, a lamp throws a pool of light on the paving beneath it, and the foot of each wall is a little weathered.</li>
+<li>Edges are smoother: roof edges and cornices show fewer stair-steps.</li>
+<li>The glow around lamps is gentler.</li>
+</ul>
+<p>sha256 6c45ac0d187e365b8d2b04ad66d9bd9a05713d2c3bd221ade50c8f027622114b</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.25/Overworld-0.6.25.dmg" length="35719201" type="application/octet-stream" sparkle:edSignature="nTiQnULylC8Voivgnn9KmjpErQ98l8jMNHiuoEGMvA3jm5imkXzzTX3tLmpYG3glWxLU9ENdlsHoefRi3DWHCQ=="/>
+    </item>
+    <item>
       <title>Overworld 0.6.24</title>
       <pubDate>Tue, 15 Dec 2026 07:07:14 +0000</pubDate>
       <sparkle:version>0.6.24</sparkle:version>
