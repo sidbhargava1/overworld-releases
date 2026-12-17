@@ -1,0 +1,14 @@
+    <item>
+      <title>Overworld 0.6.27</title>
+      <pubDate>Thu, 17 Dec 2026 02:54:55 +0000</pubDate>
+      <sparkle:version>0.6.27</sparkle:version>
+      <sparkle:shortVersionString>0.6.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Livia has a new look: her frames are redrawn in the painterly anime style of her character sheet, in her navy coat with the teal lining and platinum hair. For now she no longer blinks.</li>
+</ul>
+<p>sha256 541b4c542fe5cf9edfe34d8f2b254f5565d939afc165a9de02021df24970e7d6</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.6.27/Overworld-0.6.27.dmg" length="36102509" type="application/octet-stream" sparkle:edSignature="Eh1mgDQOTTCFPqDBnu9L34Skfa3I/BiqKlXie2o6ZgB+Jg6ePX4za4vqKgVuA72v3xdRPORDZAFLENv1Z8yWCA=="/>
+    </item>
