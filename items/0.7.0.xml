@@ -1,0 +1,22 @@
+    <item>
+      <title>Overworld 0.7.0</title>
+      <pubDate>Thu, 24 Dec 2026 01:31:21 +0000</pubDate>
+      <sparkle:version>0.7.0</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Overworld has a new town, the lantern harbour. Everyone gets it, and there is nothing to switch on.</li>
+<li>Your projects are houses on the harbour, and you can go inside them.</li>
+<li>You can zoom out to see the whole harbour.</li>
+<li>Click a person to follow them around the harbour.</li>
+<li>Not in the new town yet: the buttons that appear over a house, talking to a house's manager with the mic, and the Piazza. To open a session, go to its manager's card and choose "Copy and open session". The bank is still in the Hall card. The mic is off in the new town and its setting is hidden; your choice is remembered for when it returns.</li>
+<li>Also not there yet: moving between houses with Tab, the manager standing at a house's door, and the notice board in the scene (the Hall card still opens it).</li>
+<li>If your Mac cannot draw the harbour, Overworld shows the old town after about 20 seconds, each time it starts.</li>
+<li>The Settings window now fits your screen, and scrolls.</li>
+<li>The harbour uses more memory than the town: up to about twice as much (measured in tests, without a window on screen).</li>
+</ul>
+<p>sha256 55b24bcfdb979d0255b2fcfd5dfbca8cbb3cf865d6d349f14248d1177758c9c0</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.7.0/Overworld-0.7.0.dmg" length="46892909" type="application/octet-stream" sparkle:edSignature="u65vR3d0VPqNcGXCxXrHZ1OySpXDPZ5PSkNuujtpijjWO+hBO+zNvEhwIAzy/HnMfSqEdMAGG73f5JXpy1+GCg=="/>
+    </item>
