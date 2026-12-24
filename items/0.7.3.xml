@@ -1,0 +1,15 @@
+    <item>
+      <title>Overworld 0.7.3</title>
+      <pubDate>Thu, 24 Dec 2026 17:47:47 +0000</pubDate>
+      <sparkle:version>0.7.3</sparkle:version>
+      <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The harbour is dressed for Christmas, with lights, a tree, wreaths and snow. Everything comes down by itself after 26 December.</li>
+<li>When Claude Code compacts a session while it is in a folder outside any project, the session now keeps its house. Agents it starts there go to that house instead of standing outside.</li>
+</ul>
+<p>sha256 e3dbd419be712c45a3f551853d91ed719e8564751b22e30e57373b9f29cdcd6d</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.7.3/Overworld-0.7.3.dmg" length="47199038" type="application/octet-stream" sparkle:edSignature="9Df3ZgYmFd6zvdHDMKFXBTChk/d1eoSCQLVnytNMxejVQyFtuT2Qzp5F71/cQ8c8SI8QG+OAOa+osjSFFl7PBg=="/>
+    </item>
