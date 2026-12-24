@@ -1,0 +1,20 @@
+    <item>
+      <title>Overworld 0.7.1</title>
+      <pubDate>Thu, 24 Dec 2026 02:08:02 +0000</pubDate>
+      <sparkle:version>0.7.1</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The panel under the notch is new. Unless something is waiting for you or everything is paused, it starts with the next finish time, when there is one.</li>
+<li>A timeline shows the faces of who finishes when over the next 24 hours.</li>
+<li>Click a job to open it where it is. If its finish time has moved, it shows the earlier time, and the reason when one was given.</li>
+<li>A waiting permission has a button that brings your terminal app forward, when Overworld can tell which app it is. You still answer in the session.</li>
+<li>When a to-do list is out of date, the panel says so.</li>
+<li>Your usage limit and Pause all are at the bottom, if you have switched them on in Settings.</li>
+<li>The charts and the token count are gone from the panel.</li>
+</ul>
+<p>sha256 b8bffb854ebea3681cdc9f81f9e20f8d104f87a328551723378aa5342893cd1f</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.7.1/Overworld-0.7.1.dmg" length="46792815" type="application/octet-stream" sparkle:edSignature="zh8XmseOu2L83Qgk4XqWLfC7g1Rn+PPrH3Cq+UgSEbqwfW+N4m9btiblv+FU8qLD46XtcdTF6dp+IMf6nqPWCQ=="/>
+    </item>
