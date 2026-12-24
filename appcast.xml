@@ -5,6 +5,24 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/overworld-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Overworld 0.7.2</title>
+      <pubDate>Thu, 24 Dec 2026 05:26:50 +0000</pubDate>
+      <sparkle:version>0.7.2</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>On a Mac with a notch, Overworld now starts there. Open the harbour from the notch, the Dock or the menu bar. To open it at start as before, turn on "Open the harbour when Overworld starts" in Settings.</li>
+<li>Closing the harbour frees its memory after about two minutes.</li>
+<li>"Take me there" in the panel now goes to the session's own tab in iTerm. With other terminals the button names the app and brings it forward, when Overworld can tell which one it is. Before, it often opened the wrong app.</li>
+<li>Agents that were left standing outside now move into their session's house when it has one.</li>
+<li>First-time setup has its own window.</li>
+</ul>
+<p>sha256 664f7d8217080095714d981403324a231ad05b6428c0ea748fca80456beb4404</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/overworld-releases/releases/download/v0.7.2/Overworld-0.7.2.dmg" length="47055548" type="application/octet-stream" sparkle:edSignature="ZdxwRpDJRQFsp2RKiLH7M9vGpa105esNuWzValmtz/mLt4of+eQS2tVKU++qO/4IDbl9crMtj8lLm8PXoEqhAw=="/>
+    </item>
+    <item>
       <title>Overworld 0.7.1</title>
       <pubDate>Thu, 24 Dec 2026 02:08:02 +0000</pubDate>
       <sparkle:version>0.7.1</sparkle:version>
